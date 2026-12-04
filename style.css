@@ -127,3 +127,6 @@ input[type=radio],input[type=checkbox]{accent-color:#3fa8ff;min-width:16px;min-h
 @media(min-width:960px){
  .app-shell>.hero{height:58px!important;min-height:58px!important;max-height:58px!important;margin-bottom:5px!important}
 }
+
+/* Center-first typography. Existing explicit left/right rules remain for readable tables, long instructions and icon-led rows. */
+body { text-align: center; }
